@@ -1,0 +1,47 @@
+@ClinicManagement_HostAddress = http://localhost:5024
+
+GET {{ClinicManagement_HostAddress}}/api/clinics
+Accept: application/json
+
+###
+
+GET {{ClinicManagement_HostAddress}}/api/doctors
+Accept: application/json
+
+###
+
+GET {{ClinicManagement_HostAddress}}/api/doctors/1
+Accept: application/json
+
+###
+
+POST {{ClinicManagement_HostAddress}}/api/doctors
+Content-Type: application/json
+
+{
+  "fullName": "Dr. Nour Hassan",
+  "email": "nour.hassan@medicore.com",
+  "phone": "01233445566",
+  "title": "Resident",
+  "yearsOfExperience": 1,
+  "clinicId": 1
+}
+
+###
+
+PUT {{ClinicManagement_HostAddress}}/api/doctors/1
+Content-Type: application/json
+
+{
+  "fullName": "Dr. Mona Adel",
+  "email": "mona.adel@medicore.com",
+  "phone": "01005552187",
+  "title": "Consultant",
+  "yearsOfExperience": 9,
+  "clinicId": 2
+}
+
+###
+
+DELETE {{ClinicManagement_HostAddress}}/api/doctors/7
+Accept: application/json

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Alnoor",
+    "specialty": "Heart",
+    "location": "DownTown",
+    "phone": "01222355877",
+    "isActive": true
+  },
+  {
+    "name": "Alshifa",
+    "specialty": "Dermatology",
+    "location": "Nasr City",
+    "phone": "01011223344",
+    "isActive": true
+  },
+  {
+    "name": "ElSalam",
+    "specialty": "Pediatrics",
+    "location": "Maadi",
+    "phone": "01155667788",
+    "isActive": true
+  }
+]

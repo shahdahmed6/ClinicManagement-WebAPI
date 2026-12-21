@@ -1,0 +1,50 @@
+[
+  {
+    "fullName": "Dr. Mona Adel",
+    "email": "mona.adel@medicore.com",
+    "phone": "01005552187",
+    "title": "Specialist",
+    "yearsOfExperience": 8,
+    "clinicName": "Alshifa"
+  },
+  {
+    "fullName": "Dr. Salma Youssef",
+    "email": "salma.youssef@medicore.com",
+    "phone": "01099887766",
+    "title": "Specialist",
+    "yearsOfExperience": 11,
+    "clinicName": "Alshifa"
+  },
+  {
+    "fullName": "Dr. Karim Fathy",
+    "email": "karim.fathy@medicore.com",
+    "phone": "01223456789",
+    "title": "Consultant",
+    "yearsOfExperience": 19,
+    "clinicName": "Alnoor"
+  },
+  {
+    "fullName": "Dr. Tarek Nabil",
+    "email": "tarek.nabil@medicore.com",
+    "phone": "01555667788",
+    "title": "Consultant",
+    "yearsOfExperience": 22,
+    "clinicName": "Alnoor"
+  },
+  {
+    "fullName": "Dr. Hana Samir",
+    "email": "hana.samir@medicore.com",
+    "phone": "01144556677",
+    "title": "Resident",
+    "yearsOfExperience": 2,
+    "clinicName": "ElSalam"
+  },
+  {
+    "fullName": "Dr. Ali Mostafa",
+    "email": "ali.mostafa@medicore.com",
+    "phone": "01277665544",
+    "title": "Resident",
+    "yearsOfExperience": 3,
+    "clinicName": "ElSalam"
+  }
+]
